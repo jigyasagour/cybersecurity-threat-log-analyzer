@@ -1,0 +1,6 @@
+Severity,Count,Percentage (%),Avg Per Day
+Critical,3,1.0,0.21
+High,54,18.0,3.86
+Medium,97,32.33,6.93
+Low,137,45.67,9.79
+Unknown,9,3.0,0.64

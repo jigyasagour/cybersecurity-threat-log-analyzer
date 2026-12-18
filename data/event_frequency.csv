@@ -1,0 +1,13 @@
+Event Type,Count,Percentage (%)
+User Login,77,25.67
+Failed Login,53,17.67
+File Access,47,15.67
+User Logout,34,11.33
+Firewall Block,30,10.0
+Password Change,15,5.0
+Port Scan Alert,13,4.33
+Account Lockout,10,3.33
+Privilege Escalation Alert,7,2.33
+Unusual Data Transfer,7,2.33
+Policy Violation,6,2.0
+Malware Detection Alert,1,0.33

@@ -1,0 +1,316 @@
+Log ID,Timestamp,Source IP,Username,Event Type,Login Status,Severity,Protocol,Event Description
+LOG-0207,2026-12-09 16:35:01,203.0.113.60,helpdesk_01,File Access,N/A,Medium,SMB,Opened configuration backup archive.
+LOG-0034,2026-12-04 01:05:46,198.51.100.66,helpdesk_01,File Access,N/A,Low,FTP,Accessed shared department report folder.
+LOG-0164,2026-12-10 20:21:42,192.0.2.45,grace.chen,User Login,Success,Low,RDP,
+LOG-0079,2026-12-09 08:13:53,203.0.113.176,grace.chen,Failed Login,Failed,Medium,FTP,Login rejected due to expired or incorrect credentials.
+LOG-0094,2026-12-04 17:39:42,203.0.113.60,farhan.ali,File Access,N/A,Low,HTTPS,Downloaded quarterly template document.
+LOG-0230,2026-12-09 00:53:07,198.51.100.160, CLARA.DIAZ ,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0026,2026-12-07 22:29:09,192.0.2.17,clara.diaz,File Access,N/A,Low,FTP,Opened configuration backup archive.
+LOG-0010,2026-12-07 02:12:45,203.0.113.77,svc_backup,Failed Login,Failed,Medium,SSH,Repeated failed login attempt #1 recorded (synthetic).
+LOG-0064,2026-12-10 19:50:20,203.0.113.176,jack.turner,Failed Login,Failed,Medium,FTP,Repeated authentication error recorded for account.
+LOG-0083,2026-12-03 14:20:13,203.0.113.149,farhan.ali,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0168,2026-12-05 12:58:21,203.0.113.16,alice.morgan,Password Change,Success,Low,HTTPS,Scheduled credential rotation completed.
+LOG-0194,2026-12-10 14:09:10,203.0.113.199,helpdesk_01,Unusual Data Transfer,N/A,Medium,SMB,Large archive copy recorded outside normal hours.
+LOG-0158,2026-12-11 00:30:54,203.0.113.60,grace.chen,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0061,2026-12-04 07:22:19,203.0.113.118,david.kim,User Login,Success,,RDP,Routine user authentication completed.
+LOG-0146,2026-12-02 15:01:39,198.51.100.217,farhan.ali,Failed Login,Failed,Medium,SSH,Repeated authentication error recorded for account.
+LOG-0199,2026-12-05 10:17:28,198.51.100.160,clara.diaz,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0214,2026-12-12 14:21:11,198.51.100.66,svc_reports,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0280,2026-12-07 18:55:34,203.0.113.36,svc_backup,Account Lockout,Locked,High,,Account temporarily locked after exceeding failed login limit.
+LOG-0255,2026-12-09 19:43:41,192.0.2.17,jack.turner,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0043,2026-12-02 16:53:00,198.51.100.72,admin_demo,Firewall Block,N/A,Medium,RDP,Blocked access attempt to restricted administrative port.
+LOG-0006,2026-12-03 01:17:29,198.51.100.42,admin_demo,Failed Login,Failed,High,SSH,Repeated failed login attempt #6 recorded (synthetic).
+LOG-0240,2026-12-12 10:31:32,203.0.113.149,henry.okafor,Account Lockout,Locked,High,RDP,Account temporarily locked after exceeding failed login limit.
+LOG-0228,2026-12-12 14:49:26,198.51.100.72,clara.diaz,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0165,2026-12-14 00:18:38,192.0.2.65,farhan.ali,File Access,N/A,,FTP,Opened configuration backup archive.
+LOG-0296,2026-12-13 07:48:53,192.0.2.139,david.kim,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0275,2026-12-08 11:45:37,198.51.100.66,ben.carter,Failed Login,Failed,High,SSH,Login rejected due to expired or incorrect credentials.
+LOG-0120,2026-12-05 12:28:56,198.51.100.66,ben.carter,Failed Login,Failed,Medium,RDP,Repeated authentication error recorded for account.
+LOG-0300,2026-12-09 00:33:02,198.51.100.72,helpdesk_01,File Access,N/A,Low,SMB,Downloaded quarterly template document.
+LOG-0077,2026-12-05 19:18:15,192.0.2.17,farhan.ali,Firewall Block,N/A,High,SMTP,Inbound connection denied by perimeter firewall rule.
+LOG-0149,2026-12-11 23:34:26,203.0.113.36,grace.chen,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0039,2026-12-12 21:36:30,203.0.113.118,admin_demo,File Access,N/A,Medium,,Accessed shared department report folder.
+LOG-0153,2026-12-04 21:13:04,198.51.100.217,david.kim,User Login,Success,,HTTPS,Interactive session started from corporate workstation.
+LOG-0058,2026-12-11 09:22:49,198.51.100.217,helpdesk_01,User Logout,N/A,Low,RDP,User ended session normally.
+LOG-0276,2026-12-03 15:36:03,198.51.100.217,henry.okafor,Policy Violation,N/A,Medium,SMTP,Unapproved file transfer protocol usage flagged by policy.
+LOG-0281,2026-12-09 10:46:14,203.0.113.38,admin_demo,Firewall Block,N/A,Medium,SMB,Blocked access attempt to restricted administrative port.
+LOG-0298,2026-12-04 14:36:53,203.0.113.118,henry.okafor,Password Change,Success,Medium,HTTPS,Scheduled credential rotation completed.
+LOG-0114,2026-12-01 18:53:55,203.0.113.38,admin_demo,File Access,,Medium,FTP,Accessed shared department report folder.
+LOG-0004,2026-12-03 01:15:24,198.51.100.42,admin_demo,Failed Login,Failed,Medium,SSH,Repeated failed login attempt #4 recorded (synthetic).
+LOG-0187,2026-12-12 15:33:33,203.0.113.199,farhan.ali,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0112,2026-12-12 04:28:07,203.0.113.149,svc_reports,File Access,N/A,Medium,FTP,Downloaded quarterly template document.
+LOG-0220,2026-12-10 15:23:23,203.0.113.149,admin_demo,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0105,2026-12-07 17:40:43,192.0.2.199,clara.diaz,Failed Login,Failed,Medium,HTTPS,Authentication failed: invalid password provided.
+LOG-0085,2026-12-01 05:14:41,198.51.100.72,admin_demo,Failed Login,Failed,Medium,SSH,Authentication failed: invalid password provided.
+LOG-0078,2026-12-03 14:44:09,203.0.113.32,ben.carter,Failed Login,Failed,High,FTP,Login rejected due to expired or incorrect credentials.
+LOG-0047,2026-12-10 16:10:03,198.51.100.160,ben.carter,Privilege Escalation Alert,N/A,High,SSH,Unexpected request for elevated administrative privileges.
+LOG-0046,2026-12-05 08:37:47,198.51.100.217,alice.morgan,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0018,2026-12-11 22:12:41,192.0.2.155,ben.carter,Failed Login,Failed,Medium,SSH,Repeated failed login attempt #1 recorded (synthetic).
+LOG-0181,2026-12-03 18:04:11,198.51.100.66,henry.okafor,User Logout,N/A,Low,RDP,Session closed after idle timeout.
+LOG-0184,2026-12-14 18:55:54,198.51.100.72,jack.turner,Firewall Block,N/A,High,DNS,Inbound connection denied by perimeter firewall rule.
+LOG-0141,2026-12-11 12:50:28,192.0.2.199,jack.turner,Account Lockout,Locked,High,HTTPS,
+LOG-0025,2026-12-14 13:25:17,198.51.100.72,david.kim,Firewall Block,N/A,High,RDP,Blocked access attempt to restricted administrative port.
+LOG-0074,2026-12-04 01:29:08,203.0.113.149,svc_backup,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0205,2026-12-08 08:40:32,203.0.113.118,svc_reports,Port Scan Alert,N/A,Medium,SMB,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0109,2026-12-08 15:18:02,203.0.113.118,elena.petrova,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0091,2026-12-07 22:57:53,203.0.113.149,svc_reports,File Access,,Low,HTTPS,Accessed shared department report folder.
+LOG-0117,2026-12-06 15:18:42,203.0.113.60,helpdesk_01,File Access,N/A,Low,HTTPS,Accessed shared department report folder.
+LOG-0174,2026-12-13 13:07:00,198.51.100.66,svc_reports,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0008,2026-12-03 01:33:39,198.51.100.42,admin_demo,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #8 recorded (synthetic).
+LOG-0293,2026-12-14 04:58:00,203.0.113.32,david.kim,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0185,2026-12-08 21:41:12,192.0.2.139,jack.turner,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0270,2026-12-12 18:07:29,192.0.2.65,clara.diaz,Policy Violation,N/A,Medium,SMTP,Attempted access outside approved department schedule.
+LOG-0174,2026-12-13 13:07:00,198.51.100.66,svc_reports,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0297,2026-12-01 11:47:09,203.0.113.38,elena.petrova,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0222,2026-12-09 16:07:16,192.0.2.17,svc_reports,Policy Violation,N/A,Medium,HTTPS,Attempted access outside approved department schedule.
+LOG-0133,2026-12-08 12:57:01,192.0.2.199,farhan.ali,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0156,2026-12-03 05:26:33,192.0.2.45,svc_reports,Port Scan Alert,N/A,Medium,DNS,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0095,2026-12-03 13:51:16,192.0.2.139,elena.petrova,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0246,2026-12-09 02:12:38,198.51.100.160,grace.chen,File Access,N/A,Low,SMB,Accessed shared department report folder.
+LOG-0076,2026-12-08 11:53:40,192.0.2.17,admin_demo,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0148,2026-12-05 01:06:15,198.51.100.217,clara.diaz,File Access,N/A,Medium,HTTPS,Downloaded quarterly template document.
+LOG-0234,2026-12-01 21:16:41,203.0.113.32,admin_demo,File Access,N/A,Medium,FTP,Opened configuration backup archive.
+LOG-0263,2026-12-09 08:58:58,203.0.113.199,grace.chen,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0209,2026-12-12 09:49:37,192.0.2.139,clara.diaz,Firewall Block,N/A,Medium,SMB,Blocked access attempt to restricted administrative port.
+LOG-0115,2026-12-13 15:33:41,203.0.113.149,elena.petrova,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0144,2026-12-13 09:09:48,203.0.113.118,helpdesk_01,Failed Login,Failed,High,HTTPS,Authentication failed: invalid password provided.
+LOG-0212,2026-12-05 16:30:16,192.0.2.199,admin_demo,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0233,2026-12-10 18:39:46,192.0.2.139,helpdesk_01,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0262,2026-12-08 11:48:18,192.0.2.139,elena.petrova,Firewall Block,N/A,Medium,SSH,Inbound connection denied by perimeter firewall rule.
+LOG-0060,2026-12-14 11:17:10,192.0.2.45,grace.chen,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0110,2026-12-02 12:50:50,203.0.113.32,grace.chen,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0007,2026-12-03 01:24:05,198.51.100.42,admin_demo,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #7 recorded (synthetic).
+LOG-0299,2026-12-12 15:29:10,203.0.113.16,clara.diaz,Failed Login,Failed,Medium,FTP,Authentication failed: invalid password provided.
+LOG-0031,2026-12-08 19:56:46,192.0.2.17,iris.patel,Firewall Block,N/A,Medium,SMTP,Inbound connection denied by perimeter firewall rule.
+LOG-0023,2026-12-11 22:27:20,192.0.2.155,ben.carter,Failed Login,Failed,High,SSH,Repeated failed login attempt #6 recorded (synthetic).
+LOG-0268,2026-12-06 18:06:11,203.0.113.36,henry.okafor,File Access,N/A,Medium,SMB,Accessed shared department report folder.
+LOG-0057,2026-12-10 14:08:02,192.0.2.65,farhan.ali,User Logout,N/A,Low,SSH,User ended session normally.
+LOG-0256,2026-12-05 11:19:49,192.0.2.65,svc_reports,File Access,N/A,Low,FTP,Opened configuration backup archive.
+LOG-0200,2026-12-14 13:59:01,203.0.113.176,alice.morgan,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0250,2026-12-12 22:01:38,198.51.100.66,elena.petrova,Port Scan Alert,N/A,Medium,SSH,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0183,2026-12-10 16:04:19,203.0.113.149,henry.okafor,Failed Login,Failed,Medium,SSH,Login rejected due to expired or incorrect credentials.
+LOG-0254,2026-12-06 07:33:24,192.0.2.139,clara.diaz,User Login,Success,,RDP,Interactive session started from corporate workstation.
+LOG-0295,2026-12-08 13:19:16,203.0.113.16,iris.patel,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0145,2026-12-13 12:34:07,203.0.113.149,farhan.ali,Password Change,Success,Medium,HTTPS,Scheduled credential rotation completed.
+LOG-0177,2026-12-07 13:10:51,203.0.113.149,helpdesk_01,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0102,2026-12-06 08:45:34,203.0.113.36,elena.petrova,Failed Login,Failed,Medium,,Repeated authentication error recorded for account.
+LOG-0257,2026-12-08 13:35:59,192.0.2.17,elena.petrova,Privilege Escalation Alert,N/A,High,RDP,Synthetic audit alert: role change attempt requires review.
+LOG-0067,2026-12-11 14:44:18,198.51.100.217,clara.diaz,Failed Login,Failed,Medium,FTP,Repeated authentication error recorded for account.
+LOG-0127,2026-12-07 14:02:20,198.51.100.66,svc_reports,User Logout,N/A,Low,,User ended session normally.
+LOG-0019,2026-12-11 22:15:40,192.0.2.155,ben.carter,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #2 recorded (synthetic).
+LOG-0180,2026-12-12 22:52:09,203.0.113.118,ben.carter,Failed Login,Failed,Medium,HTTPS,Authentication failed: invalid password provided.
+LOG-0211,2026-12-12 15:02:18,203.0.113.32,alice.morgan,User Logout,N/A,Low,HTTPS,Session closed after idle timeout.
+LOG-0020,2026-12-11 22:18:15,192.0.2.155,ben.carter,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #3 recorded (synthetic).
+LOG-0155,2026-12-11 02:00:22,203.0.113.118,jack.turner,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0093,2026-12-14 12:20:54,203.0.113.118,helpdesk_01,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0080,2026-12-01 04:48:24,203.0.113.176,iris.patel,Firewall Block,N/A,Medium,DNS,Inbound connection denied by perimeter firewall rule.
+LOG-0226,2026-12-02 02:15:50,198.51.100.66,alice.morgan,Privilege Escalation Alert,N/A,Critical,RDP,Synthetic audit alert: role change attempt requires review.
+LOG-0051,2026-12-03 01:56:15,203.0.113.16,elena.petrova,File Access,N/A,Low,HTTPS,Opened configuration backup archive.
+LOG-0073,2026-12-11 09:49:27,203.0.113.118,clara.diaz,Failed Login,Failed,High,SSH,Repeated authentication error recorded for account.
+LOG-0097,2026-12-11 15:50:01,198.51.100.72,elena.petrova,Policy Violation,N/A,Medium,FTP,Unapproved file transfer protocol usage flagged by policy.
+LOG-0016,2026-12-07 02:18:42,203.0.113.77,svc_backup,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #7 recorded (synthetic).
+LOG-0011,2026-12-07 02:13:42,203.0.113.77,svc_backup,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #2 recorded (synthetic).
+LOG-0176,2026-12-02 02:36:27,203.0.113.60,svc_reports,Port Scan Alert,N/A,High,SMB,Multiple sequential connection probes detected on test host.
+LOG-0125,2026-12-10 07:55:09,203.0.113.149,iris.patel,Port Scan Alert,N/A,High,SMB,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0098,2026-12-05 13:30:35,198.51.100.160,farhan.ali,User Login,Success,  low ,RDP,Single sign-on login succeeded.
+LOG-0069,2026-12-04 17:38:41,192.0.2.139,henry.okafor,Firewall Block,N/A,High,DNS,Inbound connection denied by perimeter firewall rule.
+LOG-0247,2026-12-03 15:33:29,203.0.113.36,,Failed Login,Failed,,HTTPS,Repeated authentication error recorded for account.
+LOG-0038,2026-12-02 05:04:32,203.0.113.118,elena.petrova,Firewall Block,N/A,High,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0017,2026-12-07 02:35:00,203.0.113.77,svc_backup,Account Lockout,Locked,High,HTTPS,Account locked after repeated synthetic failed login attempts.
+LOG-0056,2026-12-09 16:00:07,198.51.100.72,svc_reports,Privilege Escalation Alert,N/A,High,SSH,Synthetic audit alert: role change attempt requires review.
+LOG-0224,2026-12-12 09:51:43,192.0.2.139,svc_backup,User Logout,N/A,Low,RDP,User ended session normally.
+LOG-0285,2026-12-07 16:13:48,192.0.2.199,clara.diaz,User Login,Success,Low,HTTPS,Single sign-on login succeeded.
+LOG-0068,2026-12-07 10:39:36,192.0.2.65,grace.chen,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0119,2026-12-07 16:23:39,198.51.100.66,svc_backup,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0173,2026-12-05 14:38:03,203.0.113.38,,File Access,N/A,Medium,SMB,Accessed shared department report folder.
+LOG-0070,2026-12-09 19:10:42,198.51.100.72,elena.petrova,Firewall Block,N/A,High,SSH,
+LOG-0032,2026-12-14 18:32:38,203.0.113.32,clara.diaz,Firewall Block,N/A,High,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0204,2026-12-13 12:07:03,203.0.113.118,grace.chen,Account Lockout,Locked,High,SSH,Account temporarily locked after exceeding failed login limit.
+LOG-0166,2026-12-04 15:14:54,192.0.2.45,farhan.ali,File Access,N/A,Medium,SMB,Downloaded quarterly template document.
+LOG-0248,2026-12-07 04:47:53,192.0.2.65,jack.turner,Unusual Data Transfer,N/A,High,SMB,Large archive copy recorded outside normal hours.
+LOG-0126,2026-12-09 14:29:59,192.0.2.139,helpdesk_01,Failed Login,Failed,Medium,RDP,
+LOG-0178,2026-12-14 14:37:25,198.51.100.160,ben.carter,File Access,N/A,Medium,,Opened configuration backup archive.
+LOG-0087,2026-12-08 13:10:38,192.0.2.45,admin_demo,Password Change,Success,Low,HTTPS,User updated account password via self-service portal.
+LOG-0266,2026-12-05 09:21:10,203.0.113.149,svc_backup,Firewall Block,N/A,High,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0198,2026-12-03 00:41:30,203.0.113.16,iris.patel,Unusual Data Transfer,N/A,Medium,SMB,Outbound transfer volume exceeded illustrative daily baseline.
+LOG-0267,2026-12-12 12:36:43,203.0.113.32,clara.diaz,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0138,2026-12-14 11:24:36,203.0.113.16,jack.turner,Password Change,Success,Medium,https ,
+LOG-0227,2026-12-13 02:39:56,198.51.100.72,ben.carter,File Access,N/A,Medium,HTTPS,Opened configuration backup archive.
+LOG-0140,2026-12-10 03:40:12,192.0.2.17,svc_backup,Policy Violation,N/A,Medium,SMTP,Unapproved file transfer protocol usage flagged by policy.
+LOG-0203,2026-12-01 00:01:16,203.0.113.32,helpdesk_01,Port Scan Alert,N/A,Medium,DNS,Multiple sequential connection probes detected on test host.
+LOG-0147,2026-12-14 19:19:41,203.0.113.176,ben.carter,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0245,2026-12-14 22:39:07,203.0.113.36,ben.carter,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0130,2026-12-13 05:39:44,203.0.113.60,svc_backup,Failed Login,Failed,Medium,HTTPS,Repeated authentication error recorded for account.
+LOG-0039,2026-12-12 21:36:30,203.0.113.118,admin_demo,File Access,N/A,Medium,,Accessed shared department report folder.
+LOG-0011,2026-12-07 02:13:42,203.0.113.77,svc_backup,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #2 recorded (synthetic).
+LOG-0187,2026-12-12 15:33:33,203.0.113.199,farhan.ali,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0203,2026-12-01 00:01:16,203.0.113.32,helpdesk_01,Port Scan Alert,N/A,Medium,DNS,Multiple sequential connection probes detected on test host.
+LOG-0113,2026-12-05 15:28:05,192.0.2.199,grace.chen,User Login,Success,,RDP,Interactive session started from corporate workstation.
+LOG-0186,2026-12-08 13:45:05,198.51.100.160,svc_backup,Port Scan Alert,N/A,Medium,SSH,Multiple sequential connection probes detected on test host.
+LOG-0118,2026-12-06 09:49:25,198.51.100.160,helpdesk_01,User Logout,N/A,Low,RDP,
+LOG-0292,2026-12-07 17:02:55,198.51.100.72,david.kim,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0286,2026-12-10 17:49:43,192.0.2.139,david.kim,Firewall Block,N/A,High,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0182,2026-12-14 05:09:28,198.51.100.72,henry.okafor,Failed Login,Failed,High,HTTPS,Login rejected due to expired or incorrect credentials.
+LOG-0195,2026-12-01 18:46:15,203.0.113.149,jack.turner,User Logout,N/A,Low,RDP,Session closed after idle timeout.
+LOG-0197,2026-12-10 07:49:18,203.0.113.60,iris.patel,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0003,2026-12-03 01:14:21,198.51.100.42,admin_demo,Failed Login,Failed,Medium,SSH,Repeated failed login attempt #3 recorded (synthetic).
+LOG-0116,2026-12-11 01:30:22,203.0.113.176,farhan.ali,Failed Login,Failed,High,SSH,Authentication failed: invalid password provided.
+LOG-0159,2026-12-02 05:38:09,198.51.100.72,clara.diaz,Password Change,Success,Medium,HTTPS,Scheduled credential rotation completed.
+LOG-0196,2026-12-04 12:51:50,198.51.100.66,helpdesk_01,File Access,N/A,  low ,HTTPS,Opened configuration backup archive.
+LOG-0121,2026-12-03 08:35:26,198.51.100.72,david.kim,User Logout,N/A,Low,SSH,User ended session normally.
+LOG-0232,2026-12-11 04:08:40,192.0.2.65,jack.turner,Failed Login,Failed,Medium,RDP,Repeated authentication error recorded for account.
+LOG-0273,2026-12-13 09:33:28,198.51.100.160,svc_reports,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0128,2026-12-08 02:32:37,192.0.2.139,helpdesk_01,Privilege Escalation Alert,N/A,High,RDP,Unexpected request for elevated administrative privileges.
+LOG-0075,2026-12-14 16:27:53,198.51.100.217,henry.okafor,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0030,2026-12-02 16:48:17,192.0.2.139,ben.carter,Privilege Escalation Alert,N/A,Critical,RDP,Unexpected request for elevated administrative privileges.
+LOG-0084,2026-12-13 06:16:53,198.51.100.72,henry.okafor,User Login,Success,Low,RDP,Single sign-on login succeeded.
+LOG-0261,2026-12-07 15:06:43,203.0.113.36,alice.morgan,File Access,N/A,Low,HTTPS,Opened configuration backup archive.
+LOG-0108,2026-12-05 10:15:11,198.51.100.217,ben.carter,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0169,2026-12-02 18:01:05,198.51.100.160,david.kim,File Access,N/A,Medium,HTTPS,Downloaded quarterly template document.
+LOG-0259,2026-12-12 11:52:34,192.0.2.17,,Unusual Data Transfer,N/A,High,HTTPS,Outbound transfer volume exceeded illustrative daily baseline.
+LOG-0134,2026-12-03 01:33:26,203.0.113.199,clara.diaz,Port Scan Alert,N/A,Medium,SSH,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0210,2026-12-14 18:29:44,198.51.100.66,svc_backup,Failed Login,,Medium,RDP,Authentication failed: invalid password provided.
+LOG-0238,2026-12-09 11:29:07,192.0.2.17,henry.okafor,Firewall Block,N/A,Medium,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0291,2026-12-06 15:54:23,198.51.100.72,iris.patel,User Logout,N/A,Low,HTTPS,Session closed after idle timeout.
+LOG-0066,2026-12-02 05:39:20,192.0.2.45,svc_reports,Firewall Block,N/A,High,SMTP,Blocked access attempt to restricted administrative port.
+LOG-0219,2026-12-01 11:49:41,203.0.113.16,farhan.ali,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0086,2026-12-04 21:09:15,203.0.113.36, HENRY.OKAFOR ,File Access,N/A,Low,FTP,Accessed shared department report folder.
+LOG-0235,2026-12-01 18:34:18,192.0.2.65,henry.okafor,Failed Login,Failed,Medium,FTP,Login rejected due to expired or incorrect credentials.
+LOG-0160,2026-12-10 15:32:38,203.0.113.176,ben.carter,User Login,Success,Low,RDP,Single sign-on login succeeded.
+LOG-0013,2026-12-07 02:15:24,203.0.113.77,svc_backup,Failed Login,Failed,Medium,HTTPS,Repeated failed login attempt #4 recorded (synthetic).
+LOG-0036,2026-12-07 22:23:28,198.51.100.160,henry.okafor,Port Scan Alert,N/A,Medium,RDP,Multiple sequential connection probes detected on test host.
+LOG-0029,2026-12-07 15:33:16,198.51.100.217,helpdesk_01,User Login,Success,Low,RDP,Single sign-on login succeeded.
+LOG-0171,2026-12-11 15:42:27,198.51.100.66,jack.turner,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0143,2026-12-09 02:16:58,198.51.100.66,admin_demo,File Access,N/A,Medium,FTP,Downloaded quarterly template document.
+LOG-0211,2026-12-12 15:02:18,203.0.113.32,alice.morgan,User Logout,N/A,Low,HTTPS,Session closed after idle timeout.
+LOG-0132,2026-12-04 12:14:47,198.51.100.72,grace.chen,User Logout,N/A,Low,RDP,User ended session normally.
+LOG-0284,2026-12-04 09:38:02,203.0.113.149,jack.turner,Password Change,Success,Low,HTTPS,User updated account password via self-service portal.
+LOG-0052,2026-12-12 18:33:00,198.51.100.217,elena.petrova,User Login,,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0096,2026-12-09 01:15:46,203.0.113.176,henry.okafor,File Access,N/A,Low,FTP,Downloaded quarterly template document.
+LOG-0229,2026-12-08 16:22:08,198.51.100.217, SVC_BACKUP ,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0179,2026-12-06 10:04:32,192.0.2.45,iris.patel,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0243,2026-12-05 05:23:48,203.0.113.60,farhan.ali,Port Scan Alert,N/A,Medium,DNS,Multiple sequential connection probes detected on test host.
+LOG-0042,2026-12-08 10:17:29,203.0.113.118,helpdesk_01,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0090,2026-12-07 09:32:41,192.0.2.139,alice.morgan,File Access,N/A,Medium,HTTPS,Accessed shared department report folder.
+LOG-0239,2026-12-01 14:55:39,203.0.113.176,david.kim,Failed Login,Failed,Medium,HTTPS,Repeated authentication error recorded for account.
+LOG-0137,2026-12-06 04:40:27,192.0.2.17,henry.okafor,User Logout,N/A,Low,,Session closed after idle timeout.
+LOG-0027,2026-12-09 17:27:57,203.0.113.60,farhan.ali,Policy Violation,N/A,Medium,,Attempted access outside approved department schedule.
+LOG-0190,2026-12-03 04:41:44,203.0.113.60,clara.diaz,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0142,2026-12-02 05:47:26,203.0.113.199,david.kim,Failed Login,Failed,  medium ,HTTPS,Repeated authentication error recorded for account.
+LOG-0221,2026-12-09 13:41:17,203.0.113.118,ben.carter,Password Change,Success,Low,HTTPS,Scheduled credential rotation completed.
+LOG-0001,2026-12-03 01:12:10,198.51.100.42,admin_demo,Failed Login,Failed,Medium,FTP,Repeated failed login attempt #1 recorded (synthetic).
+LOG-0283,2026-12-05 19:48:07,192.0.2.199,admin_demo,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0287,2026-12-07 08:35:37,203.0.113.199,svc_backup,User Logout,N/A,Low,RDP,Session closed after idle timeout.
+LOG-0101,2026-12-05 16:38:18,192.0.2.45,helpdesk_01,User Logout,N/A,Low,SSH,User ended session normally.
+LOG-0193,2026-12-02 09:32:49,198.51.100.217,helpdesk_01,User Logout,N/A,Low,RDP,Session closed after idle timeout.
+LOG-0289,2026-12-03 04:30:15,203.0.113.118,elena.petrova,Port Scan Alert,N/A,,dns ,Multiple sequential connection probes detected on test host.
+LOG-0104,2026-12-08 13:11:03,192.0.2.17,helpdesk_01,Firewall Block,N/A,High,SSH,Inbound connection denied by perimeter firewall rule.
+LOG-0172,2026-12-04 09:22:27,192.0.2.45,elena.petrova,File Access,N/A,Medium,FTP,Opened configuration backup archive.
+LOG-0099,2026-12-06 15:17:19,192.0.2.17,david.kim,User Login,Success,Low,RDP,Routine user authentication completed.
+LOG-0037,2026-12-02 17:35:14,203.0.113.118,alice.morgan,Failed Login,Failed,Medium,SSH,Authentication failed: invalid password provided.
+LOG-0062,2026-12-07 09:49:17,203.0.113.16,svc_backup,File Access,N/A,Medium,FTP,Opened configuration backup archive.
+LOG-0151,2026-12-14 18:23:34,203.0.113.16,alice.morgan,User Logout,N/A,Low,SSH,User ended session normally.
+LOG-0048,2026-12-04 17:15:37,192.0.2.199,jack.turner,Port Scan Alert,N/A,Medium,DNS,Synthetic IDS alert: rapid port enumeration pattern.
+LOG-0223,2026-12-12 07:12:07,203.0.113.36,helpdesk_01,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0272,2026-12-08 17:23:26,198.51.100.217,henry.okafor,File Access,N/A,Low,SMB,Opened configuration backup archive.
+LOG-0012,2026-12-07 02:16:05,203.0.113.77,svc_backup,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #3 recorded (synthetic).
+LOG-0147,2026-12-14 19:19:41,203.0.113.176,ben.carter,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0201,2026-12-04 09:23:14,203.0.113.38,farhan.ali,File Access,N/A,Low,FTP,Opened configuration backup archive.
+LOG-0282,2026-12-11 14:34:24,203.0.113.118,david.kim,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0028,2026-12-02 09:09:40,203.0.113.199,admin_demo,Failed Login,Failed,High,SSH,Login rejected due to expired or incorrect credentials.
+LOG-0241,2026-12-02 20:29:15,203.0.113.32,jack.turner,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0005,2026-12-03 01:20:22,198.51.100.42,admin_demo,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #5 recorded (synthetic).
+LOG-0123,2026-12-08 16:09:24,203.0.113.32,jack.turner,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0033,2026-12-10 08:07:59,203.0.113.16,helpdesk_01,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0225,2026-12-09 12:54:10,203.0.113.199,,Firewall Block,N/A,High,SMTP,Inbound connection denied by perimeter firewall rule.
+LOG-0163,2026-12-02 09:05:27,192.0.2.45,svc_reports,Firewall Block,N/A,High,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0231,2026-12-06 03:22:33,192.0.2.65,helpdesk_01,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0269,2026-12-05 15:48:17,192.0.2.139,elena.petrova,Password Change,Success,Low,https ,Scheduled credential rotation completed.
+LOG-0139,2026-12-14 12:00:36,192.0.2.199,jack.turner,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0063,2026-12-06 01:56:16,203.0.113.199,jack.turner,User Login,Success,Low,HTTPS,Routine user authentication completed.
+LOG-0216,2026-12-02 12:19:28,203.0.113.176,clara.diaz,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0136,2026-12-08 08:57:51,203.0.113.149,elena.petrova,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0129,2026-12-09 00:46:09,203.0.113.176,helpdesk_01,Firewall Block,N/A,Medium,SSH,Blocked access attempt to restricted administrative port.
+LOG-0029,2026-12-07 15:33:16,198.51.100.217,helpdesk_01,User Login,Success,Low,RDP,Single sign-on login succeeded.
+LOG-0009,2026-12-03 01:38:00,198.51.100.42,admin_demo,Account Lockout,Locked,High,HTTPS,Account locked after repeated synthetic failed login attempts.
+LOG-0071,2026-12-11 11:09:01,192.0.2.199,david.kim,User Logout,N/A,Low,RDP,User ended session normally.
+LOG-0278,2026-12-02 08:59:57,198.51.100.72,henry.okafor,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0065,2026-12-04 19:27:00,198.51.100.160,admin_demo,File Access,N/A,Low,HTTPS,Downloaded quarterly template document.
+LOG-0045,2026-12-13 12:27:44,198.51.100.217,svc_backup,Account Lockout,Locked,High,SSH,Account temporarily locked after exceeding failed login limit.
+LOG-0015,2026-12-07 02:17:23,203.0.113.77,svc_backup,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #6 recorded (synthetic).
+LOG-0157,2026-12-13 17:06:28,198.51.100.160,david.kim,Password Change,Success,Low,HTTPS,Scheduled credential rotation completed.
+LOG-0041,2026-12-11 14:46:21,192.0.2.45,david.kim,File Access,N/A,Low,SMB,Opened configuration backup archive.
+LOG-0251,2026-12-03 19:39:49,203.0.113.60,clara.diaz,User Login,,Low,HTTPS,Single sign-on login succeeded.
+LOG-0124,2026-12-13 14:21:59,198.51.100.160,elena.petrova,Privilege Escalation Alert,N/A,High,RDP,Synthetic audit alert: role change attempt requires review.
+LOG-0290,2026-12-09 14:35:33,203.0.113.36,,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0217,2026-12-01 13:39:27,192.0.2.17,svc_backup,User Login,Success,Low,HTTPS,Single sign-on login succeeded.
+LOG-0154,2026-12-13 17:00:17,203.0.113.36,clara.diaz,Password Change,Success,Medium,HTTPS,
+LOG-0024,2026-12-11 22:32:00,192.0.2.155,ben.carter,Account Lockout,Locked,High,SSH,Account locked after repeated synthetic failed login attempts.
+LOG-0279,2026-12-03 18:46:41,203.0.113.176,farhan.ali,User Login,Success,Low,,Interactive session started from corporate workstation.
+LOG-0111,2026-12-11 12:52:09,198.51.100.72,,Failed Login,Failed,Medium,HTTPS,Repeated authentication error recorded for account.
+LOG-0082,2026-12-10 14:37:36,203.0.113.38,ben.carter,Password Change,Success,Medium,HTTPS,Scheduled credential rotation completed.
+LOG-0237,2026-12-10 19:20:46,203.0.113.16,grace.chen,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0208,2026-12-07 04:47:01,203.0.113.16,admin_demo,User Logout,N/A,Low,SSH,User ended session normally.
+LOG-0213,2026-12-14 18:21:17,192.0.2.45,admin_demo,Account Lockout,Locked,High,RDP,Identity provider locked account for safety review.
+LOG-0040,2026-12-02 14:22:27,203.0.113.176,henry.okafor,User Login,Success,Low,RDP,Single sign-on login succeeded.
+LOG-0288,2026-12-01 22:42:24,198.51.100.160,farhan.ali,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0249,2026-12-12 15:52:01,203.0.113.16,farhan.ali,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0252,2026-12-12 08:28:20,203.0.113.176,clara.diaz,File Access,N/A,Medium,ftp ,Accessed shared department report folder.
+LOG-0183,2026-12-10 16:04:19,203.0.113.149,henry.okafor,Failed Login,Failed,Medium,SSH,Login rejected due to expired or incorrect credentials.
+LOG-0202,2026-12-06 10:02:18,198.51.100.66,svc_reports,Malware Detection Alert,N/A,Critical,SMB,Suspicious attachment flagged by synthetic email scanner.
+LOG-0162,2026-12-07 13:27:20,192.0.2.17,,File Access,N/A,Low,FTP,Downloaded quarterly template document.
+LOG-0044,2026-12-08 14:57:03,203.0.113.199,grace.chen,Failed Login,Failed,Medium,FTP,Login rejected due to expired or incorrect credentials.
+LOG-0218,2026-12-11 16:51:47,203.0.113.199,alice.morgan,Firewall Block,N/A,Medium,SMTP,Blocked access attempt to restricted administrative port.
+LOG-0191,2026-12-11 10:42:44,198.51.100.160,ben.carter,Firewall Block,N/A,High,SMTP,Blocked access attempt to restricted administrative port.
+LOG-0260,2026-12-10 11:15:03,198.51.100.160,david.kim,Firewall Block,N/A,,SSH,Inbound connection denied by perimeter firewall rule.
+LOG-0106,2026-12-04 14:38:38,203.0.113.118,admin_demo,File Access,N/A,Medium,HTTPS,Downloaded quarterly template document.
+LOG-0054,2026-12-04 12:32:31,192.0.2.17,helpdesk_01,Failed Login,Failed,Medium,SSH,Repeated authentication error recorded for account.
+LOG-0002,2026-12-03 01:14:17,198.51.100.42,admin_demo,Failed Login,Failed,Medium,RDP,Repeated failed login attempt #2 recorded (synthetic).
+LOG-0050,2026-12-06 01:00:29,192.0.2.45,ben.carter,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0081,2026-12-05 08:24:21,203.0.113.60,svc_reports,File Access,N/A,Low,HTTPS,Accessed shared department report folder.
+LOG-0206,2026-12-06 01:36:26,203.0.113.199,svc_backup,Port Scan Alert,N/A,Medium,SMB,Multiple sequential connection probes detected on test host.
+LOG-0035,2026-12-03 16:10:16,198.51.100.160,helpdesk_01,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0264,2026-12-13 19:55:59,192.0.2.65,,User Login,Success,Low,SSH,Single sign-on login succeeded.
+LOG-0092,2026-12-12 18:17:39,198.51.100.217,admin_demo,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0053,2026-12-02 23:35:09,192.0.2.17,elena.petrova,User Login,Success,Low,RDP,Interactive session started from corporate workstation.
+LOG-0265,2026-12-10 13:18:29,198.51.100.217,iris.patel,Firewall Block,N/A,High,RDP,Blocked access attempt to restricted administrative port.
+LOG-0242,2026-12-05 18:43:30,192.0.2.65,,User Login,,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0014,2026-12-07 02:20:40,203.0.113.77,svc_backup,Failed Login,Failed,High,HTTPS,Repeated failed login attempt #5 recorded (synthetic).
+LOG-0089,2026-12-02 12:54:43,192.0.2.45,admin_demo,Failed Login,Failed,Medium,HTTPS,
+LOG-0274,2026-12-01 20:12:36,198.51.100.217,clara.diaz,File Access,N/A,Low,HTTPS,Opened configuration backup archive.
+LOG-0167,2026-12-13 16:49:52,198.51.100.217,alice.morgan,Unusual Data Transfer,N/A,High,HTTPS,Outbound transfer volume exceeded illustrative daily baseline.
+LOG-0253,2026-12-07 17:58:30,192.0.2.199,svc_reports,Failed Login,,Medium,RDP,Repeated authentication error recorded for account.
+LOG-0135,2026-12-10 15:58:37,203.0.113.36,david.kim,File Access,N/A,Medium,FTP,Downloaded quarterly template document.
+LOG-0059,2026-12-04 02:56:26,203.0.113.38,clara.diaz,File Access,N/A,Medium,HTTPS,Opened configuration backup archive.
+LOG-0244,2026-12-10 13:35:18,198.51.100.72,grace.chen,File Access,N/A,Medium,FTP,Downloaded quarterly template document.
+LOG-0055,2026-12-07 00:00:21,203.0.113.36,svc_backup,Account Lockout,Locked,High,SSH,Identity provider locked account for safety review.
+LOG-0051,2026-12-03 01:56:15,203.0.113.16,elena.petrova,File Access,N/A,Low,HTTPS,Opened configuration backup archive.
+LOG-0175,2026-12-07 11:32:35,203.0.113.16,ben.carter,Firewall Block,N/A,High,SSH,Blocked access attempt to restricted administrative port.
+LOG-0190,2026-12-03 04:41:44,203.0.113.60,clara.diaz,User Logout,N/A,Low,SSH,Session closed after idle timeout.
+LOG-0271,2026-12-12 12:23:39,203.0.113.118,david.kim,Password Change,,Low,HTTPS,User updated account password via self-service portal.
+LOG-0188,2026-12-07 18:38:03,192.0.2.139,ben.carter,User Login,Success,Low,HTTPS,Single sign-on login succeeded.
+LOG-0170,2026-12-06 12:46:20,198.51.100.72,alice.morgan,User Logout,N/A,,,User ended session normally.
+LOG-0059,2026-12-04 02:56:26,203.0.113.38,clara.diaz,File Access,N/A,Medium,HTTPS,Opened configuration backup archive.
+LOG-0049,2026-12-05 19:20:15,192.0.2.17,grace.chen,Firewall Block,N/A,Medium,SMB,Blocked access attempt to restricted administrative port.
+LOG-0236,2026-12-08 08:10:28,203.0.113.176,henry.okafor,Password Change,Success,Medium,HTTPS,Scheduled credential rotation completed.
+LOG-0253,2026-12-07 17:58:30,192.0.2.199,svc_reports,Failed Login,,Medium,RDP,Repeated authentication error recorded for account.
+LOG-0022,2026-12-11 22:24:44,192.0.2.155,ben.carter,Failed Login,Failed,High,RDP,Repeated failed login attempt #5 recorded (synthetic).
+LOG-0161,2026-12-09 11:27:28,203.0.113.118, GRACE.CHEN ,Unusual Data Transfer,N/A,High,FTP,Large archive copy recorded outside normal hours.
+LOG-0277,2026-12-07 08:47:13,198.51.100.72,alice.morgan,File Access,N/A,  medium ,HTTPS,Opened configuration backup archive.
+LOG-0192,2026-12-01 10:13:21,198.51.100.66,david.kim,Firewall Block,N/A,Medium,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0294,2026-12-04 19:13:25,203.0.113.118,iris.patel,User Login,,Low,SSH,Interactive session started from corporate workstation.
+LOG-0258,2026-12-14 10:18:02,192.0.2.65,svc_reports,Password Change,Success,Low,HTTPS,Scheduled credential rotation completed.
+LOG-0150,2026-12-07 04:02:44,203.0.113.16,david.kim,File Access,N/A,Medium,HTTPS,Accessed shared department report folder.
+LOG-0131,2026-12-14 13:40:45,198.51.100.66,helpdesk_01,File Access,N/A,Low,FTP,Accessed shared department report folder.
+LOG-0152,2026-12-02 07:05:42,203.0.113.32,svc_backup,User Login,Success,Low,HTTPS,Interactive session started from corporate workstation.
+LOG-0100,2026-12-06 16:48:44,203.0.113.199,david.kim,User Logout,N/A,Low,RDP,Session closed after idle timeout.
+LOG-0088,2026-12-10 12:36:43,203.0.113.60,grace.chen,Firewall Block,N/A,Medium,SSH,Inbound connection denied by perimeter firewall rule.
+LOG-0215,2026-12-12 14:38:52,203.0.113.199,iris.patel,Unusual Data Transfer,N/A,High,FTP,Outbound transfer volume exceeded illustrative daily baseline.
+LOG-0122,2026-12-11 07:59:45,192.0.2.65,iris.patel,User Login,Success,Low,SSH,Interactive session started from corporate workstation.
+LOG-0282,2026-12-11 14:34:24,203.0.113.118,david.kim,User Login,Success,Low,SSH,Routine user authentication completed.
+LOG-0021,2026-12-11 22:18:24,192.0.2.155,ben.carter,Failed Login,Failed,Medium,HTTPS,Repeated failed login attempt #4 recorded (synthetic).
+LOG-0189,2026-12-11 12:46:54,203.0.113.36,farhan.ali,File Access,N/A,Low,FTP,
+LOG-0072,2026-12-08 18:36:12,203.0.113.60,henry.okafor,User Logout,N/A,Low,HTTPS,User ended session normally.
+LOG-0107,2026-12-05 06:19:36,192.0.2.199,jack.turner,Firewall Block,N/A,Medium,RDP,Inbound connection denied by perimeter firewall rule.
+LOG-0271,2026-12-12 12:23:39,203.0.113.118,david.kim,Password Change,,Low,HTTPS,User updated account password via self-service portal.
+LOG-0103,2026-12-05 10:40:55,198.51.100.66,ben.carter,File Access,N/A,Low,FTP,Downloaded quarterly template document.
