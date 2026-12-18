@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Temporary and Office lock files
+*.tmp
+*.temp
+*.bak
+~$*.xlsx
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
